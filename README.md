@@ -5,3 +5,13 @@ this works for me. if it's useful to you, good for you.
 https://wiki.archlinux.org/title/Installation_guide
 
 https://wiki.archlinux.org/title/General_recommendations
+
+### LXQt
+
+```bash
+sudo pacman -S sddm lxqt lxqt-wayland-session labwc xorg-xwayland xdg-utils xdg-desktop-portal-wlr network-manager-applet pipewire-pulse ttf-liberation ttf-dejavu
+```
+
+```bash
+sudo systemctl enable sddm
+```
