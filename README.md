@@ -15,3 +15,16 @@ sudo pacman -S sddm lxqt lxqt-wayland-session labwc xorg-xwayland xdg-utils xdg-
 ```bash
 sudo systemctl enable sddm
 ```
+
+### Disable Lid Suspend
+
+```bash
+# ~/.config/lxqt/lxqt-powermanagement.conf
+
+[General]
+enableLidWatcher=true
+lidClosedAcAction=-1 # -1 means Nothing
+lidClosedAction=-1
+lidClosedExtMonAcAction=-1
+lidClosedExtMonAction=-1
+```
